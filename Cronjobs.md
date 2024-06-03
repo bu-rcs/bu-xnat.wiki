@@ -7,7 +7,10 @@
   - check for 2-week old data not compressed, and compress it daily  
 `0 21 * * * /home/mribkup/xnat-mribkup/dicom_maketar_xnat2.sh | mail -s "MakeTar" mhorn@bu.edu`
   - check for new data and sort it daily  
-`0 23 * * * /home/mribkup/xnat-mribkup/dicom_sort_xnat2.sh | mail -s "Sort" mhorn@bu.edu`  
+`0 23 * * * /home/mribkup/xnat-mribkup/dicom_sort_xnat2.sh | mail -s "Sort" mhorn@bu.edu` 
+- xnat
+  - dump the xnat database daily to /data/pg_dump
+`0 22 * * * /data/pgsql_backup.sh`
 - System-wide 
 ```
 [mhorn@xnat ~]$ ls /etc/cron.d
