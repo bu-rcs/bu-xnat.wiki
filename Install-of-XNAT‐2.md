@@ -89,3 +89,71 @@ sudo chown -RL --dereference xnat.xnat /var/cache/tomcat
 sudo chown -RL --dereference xnat.xnat /var/lib/tomcat
 sudo chown -RL --dereference xnat.xnat /var/log/tomcat
 ```
+# Make XNAT Destination
+- create the xnat/home folder set
+```
+sudo mkdir -p /data/xnat/home/config
+sudo mkdir /data/xnat/home/logs
+sudo mkdir /data/xnat/home/plugins
+sudo mkdir /data/xnat/home/work
+```
+- create the xnat/data folder set
+```
+sudo mkdir /data/xnat/archive
+sudo mkdir /data/xnat/build
+sudo mkdir /data/xnat/cache
+sudo mkdir /data/xnat/fileStore
+sudo mkdir /data/xnat/ftp
+sudo mkdir /data/xnat/inbox
+sudo mkdir /data/xnat/prearchive
+```
+- grant ownership of folders to tomcat service user xnat.xnat
+```
+sudo chown -R xnat:xnat /data
+```
+# Configure XNAT
+- create the xnat config properties file
+```
+sudo touch /data/xnat/home/config/xnat-conf.properties
+sudo nano /data/xnat/home/config/xnat-conf.properties
+```
+- inside the xnat-conf.properties file:
+`datasource.driver=org.postgresql.Driver`
+`datasource.url=jdbc:postgresql://localhost/xnat`
+`datasource.username=xnat`
+`datasource.password=ozymandias`
+
+`hibernate.dialect=org.hibernate.dialect.PostgreSQL9Dialect`
+`hibernate.hbm2ddl.auto=update`
+`hibernate.show_sql=false`
+`hibernate.cache.use_second_level_cache=true`
+`hibernate.cache.use_query_cache=true`
+# Install XNAT Webapp
+- retrieve latest war file (1.8.9.2)
+```
+cd ~
+wget https://api.bitbucket.org/2.0/repositories/xnatdev/xnat-web/downloads/xnat-web-1.8.9.2.war
+```
+- stop tomcat service
+```
+sudo service tomcat stop
+```
+- rename war file so it's available at server root path
+```
+mv xnat-web-1.8.9.2.war ROOT.war
+```
+- move war file to tomcat webapps
+```
+sudo mv ROOT.war /var/lib/tomcat/webapps
+```
+- change ownership of war file to xnat xnat
+```
+sudo chown xnat:xnat /var/lib/tomcat/webapps/ROOT.war 
+```
+- start tomcat and monitor catalina until it's succesful
+```
+sudo systemctl enable tomcat
+sudo service tomcat start
+systemctl status tomcat
+sudo tail -f /var/log/tomcat/catalina.2024-03-02.log
+```
