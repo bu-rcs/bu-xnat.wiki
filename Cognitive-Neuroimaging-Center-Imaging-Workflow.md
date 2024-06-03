@@ -2,7 +2,7 @@
 ### Scanner
 There is a 3T Siemens MAGNETOM Prisma MRI scanner in the CNC. The system OS and software suite was upgraded to Siemens XA30 in 03/2024. This had considerable changes to operation, file-naming convention, file-storage convention, and processing.
 ### Images
-Images are originally stored on the MRI console itself. It has about a 2-week local lifetime on the system and is set to automatically remove old files as new ones are acquired. The machine uses the conventional medical imaging standard called DICOMS, which contain both imaging data (2D, 3D, or 4D) as-well as metadata that contain critical information about the scan parameters. The scanner also hosts RAW data, which contains data before the standardized Fourier transforms are applied. This is useful for some researches interested in looking at improving the scan physics. 
+Images are originally stored on the MRI console itself. It has about a 2-week local lifetime on the system and is set to automatically remove old files as new ones are acquired. The machine uses the conventional medical imaging standard called DICOMs, which contain both imaging data (2D, 3D, or 4D) as-well as metadata that contain critical information about the scan parameters. The scanner also hosts RAW data, which contains data before the standardized Fourier transforms are applied. This is useful for some researches interested in looking at improving the scan physics. 
 ### External Machines
 There's a number of machines that are used and involved in to workflow. This is a list of the machines:
   - **xnat.db.bu.edu**  
