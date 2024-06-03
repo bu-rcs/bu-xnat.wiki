@@ -32,6 +32,10 @@ certwatch  logrotate  man-db.cron  mlocate
 0anacron
 ```
 ## xnat-db.bu.edu
+- postgres
+```
+0 22 * * * /var/lib/pgsql/scripts/pgsql_backup.sh
+```
 - System-wide 
 ```
 [mhorn@xnat ~]$ ls /etc/cron.d
