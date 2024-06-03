@@ -1,7 +1,8 @@
-### mribkup
-[update sort and tar](https://bu.service-now.com/incident.do?sys_id=d248bd7e87ceedd018577408dabb3598&sysparm_view=mygroupswork&sysparm_record_target=task&sysparm_record_row=9&sysparm_record_rows=9&sysparm_record_list=assignment_group%3Djavascript%3AgetMyGroupsAdvanced%280%29%5E123TEXTQUERY321%3Dxnat%5EORDERBYDESCzztextsearchyy)
+These are tickets about XNAT in the new ServiceNow that can be helpful for context in the initiation of this workflow:
+- ### mribkup
+  - [update sort and tar](https://bu.service-now.com/incident.do?sys_id=d248bd7e87ceedd018577408dabb3598&sysparm_view=mygroupswork&sysparm_record_target=task&sysparm_record_row=9&sysparm_record_rows=9&sysparm_record_list=assignment_group%3Djavascript%3AgetMyGroupsAdvanced%280%29%5E123TEXTQUERY321%3Dxnat%5EORDERBYDESCzztextsearchyy)
 
-### other
-[xnat crash due to capacity](https://bu.service-now.com/incident.do?sys_id=d3287d479337e190511bfd0d6cba10f9&sysparm_view=mygroupswork&sysparm_record_target=task&sysparm_record_row=8&sysparm_record_rows=9&sysparm_record_list=assignment_group%3Djavascript%3AgetMyGroupsAdvanced%280%29%5E123TEXTQUERY321%3Dxnat%5EORDERBYDESCzztextsearchyy)
-[xnat crash due to capacity 2](https://bu.service-now.com/incident.do?sys_id=80cf5d4893cc7990511bfd0d6cba10ab&sysparm_view=mygroupswork&sysparm_record_target=task&sysparm_record_row=2&sysparm_record_rows=9&sysparm_record_list=assignment_group%3Djavascript%3AgetMyGroupsAdvanced%280%29%5E123TEXTQUERY321%3Dxnat%5EORDERBYDESCzztextsearchyy)
-[BUMC XNAT consulting](https://bu.service-now.com/incident.do?sys_id=27fc0c0e8719e190a38aedfc0ebb352c&sysparm_view=mygroupswork&sysparm_record_target=task&sysparm_record_row=3&sysparm_record_rows=9&sysparm_record_list=assignment_group%3Djavascript%3AgetMyGroupsAdvanced%280%29%5E123TEXTQUERY321%3Dxnat%5EORDERBYDESCzztextsearchyy)
+- ### other
+  - [xnat crash due to capacity](https://bu.service-now.com/incident.do?sys_id=d3287d479337e190511bfd0d6cba10f9&sysparm_view=mygroupswork&sysparm_record_target=task&sysparm_record_row=8&sysparm_record_rows=9&sysparm_record_list=assignment_group%3Djavascript%3AgetMyGroupsAdvanced%280%29%5E123TEXTQUERY321%3Dxnat%5EORDERBYDESCzztextsearchyy)
+  - [xnat crash due to capacity 2](https://bu.service-now.com/incident.do?sys_id=80cf5d4893cc7990511bfd0d6cba10ab&sysparm_view=mygroupswork&sysparm_record_target=task&sysparm_record_row=2&sysparm_record_rows=9&sysparm_record_list=assignment_group%3Djavascript%3AgetMyGroupsAdvanced%280%29%5E123TEXTQUERY321%3Dxnat%5EORDERBYDESCzztextsearchyy)
+  - [BUMC XNAT consulting](https://bu.service-now.com/incident.do?sys_id=27fc0c0e8719e190a38aedfc0ebb352c&sysparm_view=mygroupswork&sysparm_record_target=task&sysparm_record_row=3&sysparm_record_rows=9&sysparm_record_list=assignment_group%3Djavascript%3AgetMyGroupsAdvanced%280%29%5E123TEXTQUERY321%3Dxnat%5EORDERBYDESCzztextsearchyy)
