@@ -6,12 +6,28 @@ Images are originally stored on the MRI console itself. It has about a 2-week lo
 
 - ### External Machines
 There's a number of machines that are used and involved in to workflow. This is a list of the machines:
-  - **xnat.db.bu.edu** : 1 of 2 VMs that host the BU XNAT-1 system. This machine is host of the postgresql database and caching.
-  - **xnat.bu.edu** : 2 of 2 VMs that hosts the BU XNAT-1 system. This machine is host of the tomcat, nginx, and java app. 
-  - **nas1:/ou/cilse-cnc** : 1 of 2 Linux NAS machines that hosts the actual XNAT install. This includes the WAR file, data, pre-archive, etc. 
-  - **nas2:/ou/cilse-cnc** : 2 of 2 Linux NAS machines that I can't tell what it does. It's mounted RO. 
-  - **nas-ru1.bu.edu** : Windows mount for the scan data. This is the alternative plain-sorted backup of the imaging data. 
-  - **xnat2.bu.edu** : The new VM that hosts the BU XNAT-2 system. This machine hosts all working process of XNAT. 
+  - **xnat.db.bu.edu**  
+  1 of 2 VMs that host the BU XNAT-1 system. This machine is host of the postgresql database and caching.
+  - **xnat.bu.edu**  
+  2 of 2 VMs that hosts the BU XNAT-1 system. This machine is host of the tomcat, nginx, and java app. 
+  - **nas1:/ou/cilse-cnc**  
+  1 of 2 Linux NAS machines that hosts the actual XNAT install. This includes the WAR file, data, pre-archive, etc. 
+  - **nas2:/ou/cilse-cnc**  
+  2 of 2 Linux NAS machines that I can't tell what it does. It's mounted RO. 
+  - **nas-ru1.bu.edu**   
+  Windows mount for the scan data. This is the alternative plain-sorted backup of the imaging data. 
+  - **xnat2.bu.edu**  
+  The new VM that hosts the BU XNAT-2 system. This machine hosts all working process of XNAT. 
+
+- ### Workflow
+1. Scan is acquired on the MRI machine and images (DICOMS) are stored locally on the scanner.
+2. Images are pushed to Windows NAS (nas-ru1.bu.edu:/DATA/tmp) from the scanner. 
+3. Images are separately pushed to BU XNAT-1 (xnat.bu.edu).
+4. Each night, a cronjob on xnat2.bu.edu is run under service user mribkup. This cronjob does 2 things to the images in nas-ru1.bu.edu:/DATA/tmp
+  a. Sort the new DICOMS into nas-ru1.bu.edu:/DATA/INVESTIGATORS by the lab PI. Once sorted, removed from /DATA/tmp. 
+  b. Archives (tar and zip) studies within nas-ru1.bu.edu:/DATA/INVESTIGATORS that are older than 2-weeks old. 
+5. Cronjob runs daily on xnat2.bu.edu under service user mribkup. This cronjob checks the storage utility on nas-ru1.bu.edu and nas1:/ou/cilse-cnc. 
+6. Once pushed to BU XNAT-1 (xnat.bu.edu), images are automatically sorted/tagged by the system. This data is stored on nas1:/ou/cilse-cnc. 
 
 # ServiceNow Archive
 There are a number of historical tickets about XNAT-1 that can be helpful for context in the initiation of this workflow:
