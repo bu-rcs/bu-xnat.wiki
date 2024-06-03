@@ -1,4 +1,4 @@
-There is a sub-module within this repo called [xnat-mribkup](https://github.com/bu-rcs/xnat-mribkup). This contains the legacy scripts used for sorting and compressing the DICOMS as well as the new scripts.  
+There is a sub-module within this repo called [xnat-mribkup](https://github.com/bu-rcs/xnat-mribkup). This contains the legacy scripts used for sorting and compressing the DICOMS as well as the new scripts. These scripts are run via cronjobs which you can see on the [Cronjobs page](https://github.com/bu-rcs/bu-xnat/wiki/Cronjobs).   
 
 - ### Current Scripts  
   - https://github.com/bu-rcs/xnat-mribkup/tree/main/mhorn  
