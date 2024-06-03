@@ -1,6 +1,20 @@
 # Background
+- ### Machine
+There is a 3T Siemens MAGNETOM Prisma MRI scanner in the CNC. The system OS and software suite was upgraded to Siemens XA30 in 03/2024. This had considerable changes to operation, file-naming convention, file-storage convention, and processing.
+- ### Images
+Images are originally stored on the MRI console itself. It has about a 2-week local lifetime on the system and is set to automatically remove old files as new ones are acquired. The machine uses the conventional medical imaging standard called DICOMS, which contain both imaging data (2D, 3D, or 4D) as-well as metadata that contain critical information about the scan parameters. The scanner also hosts RAW data, which contains data before the standardized Fourier transforms are applied. This is useful for some researches interested in looking at improving the scan physics. 
+
+- ### External Machines
+There's a number of machines that are used and involved in to workflow. This is a list of the machines:
+  - xnat.db.bu.edu: 1 of 2 VMs that host the BU XNAT-1 system. This machine is host of the postgresql database and caching.
+  - xnat.bu.edu: 2 of 2 VMs that hosts the BU XNAT-1 system. This machine is host of the tomcat, nginx, and java app. 
+  - nas1:/ou/cilse-cnc: 1 of 2 Linux NAS machines that hosts the actual XNAT install. This includes the WAR file, data, pre-archive, etc. 
+  - nas2:/ou/cilse-cnc: 2 of 2 Linux NAS machines that I can't tell what it does. It's mounted RO. 
+  - nas-ru1.bu.edu: Windows mount for the scan data. This is the alternative plain-sorted backup of the imaging data. 
+  - xnat2.bu.edu: The new VM that hosts the BU XNAT-2 system. This machine hosts all working process of XNAT. 
+
+# ServiceNow Archive
 There are a number of historical tickets about XNAT-1 that can be helpful for context in the initiation of this workflow:
-## ServiceNow Archive
 - ### XNAT-1
   - [xnat + xnat.db machine provisioning](https://buarchive.service-now.com/incident.do?sys_id=0ce5c7a613999384c7743a42f244b01c&sysparm_record_target=incident&sysparm_record_row=65&sysparm_record_rows=67&sysparm_record_list=active%3Dfalse%5E123TEXTQUERY321%3Dxnat%5Eactive%3Dfalse%5E123TEXTQUERY321%3Dxnat%5Eu_restricted%3Dfalse%5EORu_userCONTAINSa84a6ea10a0a3caa01188ea4bb6cdc4f%5EORu_groupsCONTAINS880e26a30a0a3caa0186085cbcfc0fc7%5EORcaller_id%3Da84a6ea10a0a3caa01188ea4bb6cdc4f%5EORDERBYDESCsys_updated_on)
   - [xnat + xnat.db machine provisioning into Zenos](https://buarchive.service-now.com/incident.do?sys_id=837cc2be4f042f4084888d9f9310c74e&sysparm_record_target=incident&sysparm_record_row=55&sysparm_record_rows=67&sysparm_record_list=active%3Dfalse%5E123TEXTQUERY321%3Dxnat%5Eactive%3Dfalse%5E123TEXTQUERY321%3Dxnat%5Eu_restricted%3Dfalse%5EORu_userCONTAINSa84a6ea10a0a3caa01188ea4bb6cdc4f%5EORu_groupsCONTAINS880e26a30a0a3caa0186085cbcfc0fc7%5EORcaller_id%3Da84a6ea10a0a3caa01188ea4bb6cdc4f%5EORDERBYDESCsys_updated_on)
