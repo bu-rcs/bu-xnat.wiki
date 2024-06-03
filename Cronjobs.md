@@ -1,0 +1,47 @@
+## xnat2.bu.edu
+- mribkup
+  - check storage email Mitch & Stephanie 1st and 15th each month  
+`30 3 1,15 * * /home/mribkup/xnat-mribkup/check_storage.sh | mail -s "CILSE-CNC" mhorn@bu.edu,mcmains@bu.edu`
+  - check storage email Mitch daily  
+`30 3 * * * /home/mribkup/xnat-mribkup/check_storage.sh | mail -s "CILSE-CNC" mhorn@bu.edu`
+  - check for 2-week old data not compressed, and compress it daily  
+`0 21 * * * /home/mribkup/xnat-mribkup/dicom_maketar_xnat2.sh | mail -s "MakeTar" mhorn@bu.edu`
+  - check for new data and sort it daily  
+`0 23 * * * /home/mribkup/xnat-mribkup/dicom_sort_xnat2.sh | mail -s "Sort" mhorn@bu.edu`  
+- System-wide 
+```
+[mhorn@xnat ~]$ ls /etc/cron.d
+0hourly  raid-check  savestats  sysstat
+```
+```
+[mhorn@xnat ~]$ ls /etc/cron.hourly/
+0anacron
+```
+## xnat.bu.edu
+- System-wide 
+```
+[mhorn@xnat ~]$ ls /etc/cron.d
+0hourly  raid-check  savestats  sysstat
+```
+```
+[mhorn@xnat ~]$ ls /etc/cron.daily/
+certwatch  logrotate  man-db.cron  mlocate
+```
+```
+[mhorn@xnat ~]$ ls /etc/cron.hourly/
+0anacron
+```
+## xnat-db.bu.edu
+- System-wide 
+```
+[mhorn@xnat ~]$ ls /etc/cron.d
+0hourly  raid-check  savestats  sysstat
+```
+```
+[mhorn@xnat ~]$ ls /etc/cron.daily/
+certwatch  logrotate  man-db.cron  mlocate
+```
+```
+[mhorn@xnat ~]$ ls /etc/cron.hourly/
+0anacron
+```
