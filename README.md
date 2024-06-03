@@ -1,7 +1,7 @@
 Welcome to the bu-xnat wiki!
 
 
-This wiki hosts information on the XNAT system in place at the Cognitive Neuroimaging Center (CNC) within Kilachand. Please first review the [CNC Workflow](https://github.com/bu-rcs/bu-xnat/wiki/CNC-Imaging-Workflow) page to understand the context of this system. 
+This wiki hosts information on the XNAT system in place at the Cognitive Neuroimaging Center (CNC) within Kilachand. 
 
 [CNC Imaging Workflow](https://github.com/bu-rcs/bu-xnat/wiki/CNC-Imaging-Workflow)  
 [Installation of XNAT-2](https://github.com/bu-rcs/bu-xnat/wiki/Install-of-XNAT%E2%80%902)  
