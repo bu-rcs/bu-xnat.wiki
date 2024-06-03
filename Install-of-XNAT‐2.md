@@ -157,3 +157,46 @@ sudo service tomcat start
 systemctl status tomcat
 sudo tail -f /var/log/tomcat/catalina.2024-03-02.log
 ```
+# Install & Configure NGINX
+- install
+```
+sudo dnf install nginx
+y
+```
+- backup the default configuration file
+```
+sudo cp nginx.conf nginx.conf.org
+```
+- edit the configuration file
+```
+sudo nano /etc/nginx/nginx.conf
+```
+- inside the nginx.conf file:  
+`    server {`  
+        `listen          80 default_server;`  
+        `server_name     xnat2.bu.edu;`  
+        `location / {`
+                `root /var/lib/tomcat/webapps/ROOT;`  
+                `proxy_pass http://localhost:8080;`  
+                `proxy_redirect http://localhost:8080 $scheme://localhost;`  
+                `proxy_set_header Host $host;`  
+                `proxy_set_header X-Real-IP $remote_addr;`  
+                `proxy_set_header X-Forwarded-Host $host;`  
+                `proxy_set_header X-Forwarded-Server $host;`  
+                `proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;`  
+                `proxy_set_header X-Forwarded-Proto $scheme;`  
+                `proxy_connect_timeout 150;`  
+                `proxy_send_timeout 100;`  
+                `proxy_read_timeout 100;`  
+                `proxy_buffers 4 32k;`  
+                `client_max_body_size 0;`  
+                `client_body_buffer_size 128k;`  
+        `}`  
+        `access_log /var/log/nginx/xnat.access.log;`  
+        `error_log /var/log/nginx/xnat.error.log;` 
+- enable and restart nginx
+```
+sudo systemctl enable nginx
+sudo service nginx start
+systemctl status nginx
+```
