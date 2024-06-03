@@ -117,17 +117,16 @@ sudo chown -R xnat:xnat /data
 sudo touch /data/xnat/home/config/xnat-conf.properties
 sudo nano /data/xnat/home/config/xnat-conf.properties
 ```
-- inside the xnat-conf.properties file:
-`datasource.driver=org.postgresql.Driver`
-`datasource.url=jdbc:postgresql://localhost/xnat`
-`datasource.username=xnat`
-`datasource.password=ozymandias`
-
-`hibernate.dialect=org.hibernate.dialect.PostgreSQL9Dialect`
-`hibernate.hbm2ddl.auto=update`
-`hibernate.show_sql=false`
-`hibernate.cache.use_second_level_cache=true`
-`hibernate.cache.use_query_cache=true`
+- inside the xnat-conf.properties file:  
+`datasource.driver=org.postgresql.Driver`  
+`datasource.url=jdbc:postgresql://localhost/xnat`  
+`datasource.username=xnat`  
+`datasource.password=ozymandias`  
+`hibernate.dialect=org.hibernate.dialect.PostgreSQL9Dialect`  
+`hibernate.hbm2ddl.auto=update`  
+`hibernate.show_sql=false`  
+`hibernate.cache.use_second_level_cache=true`  
+`hibernate.cache.use_query_cache=true`  
 # Install XNAT Webapp
 - retrieve latest war file (1.8.9.2)
 ```
@@ -175,7 +174,7 @@ sudo nano /etc/nginx/nginx.conf
 `    server {`  
         `listen          80 default_server;`  
         `server_name     xnat2.bu.edu;`  
-        `location / {`
+        `location / {`  
                 `root /var/lib/tomcat/webapps/ROOT;`  
                 `proxy_pass http://localhost:8080;`  
                 `proxy_redirect http://localhost:8080 $scheme://localhost;`  
