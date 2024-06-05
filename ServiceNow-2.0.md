@@ -6,3 +6,6 @@ These are tickets about XNAT in the new ServiceNow that can be helpful for conte
   - [xnat crash due to capacity](https://bu.service-now.com/incident.do?sys_id=d3287d479337e190511bfd0d6cba10f9&sysparm_view=mygroupswork&sysparm_record_target=task&sysparm_record_row=8&sysparm_record_rows=9&sysparm_record_list=assignment_group%3Djavascript%3AgetMyGroupsAdvanced%280%29%5E123TEXTQUERY321%3Dxnat%5EORDERBYDESCzztextsearchyy)
   - [xnat crash due to capacity 2](https://bu.service-now.com/incident.do?sys_id=80cf5d4893cc7990511bfd0d6cba10ab&sysparm_view=mygroupswork&sysparm_record_target=task&sysparm_record_row=2&sysparm_record_rows=9&sysparm_record_list=assignment_group%3Djavascript%3AgetMyGroupsAdvanced%280%29%5E123TEXTQUERY321%3Dxnat%5EORDERBYDESCzztextsearchyy)
   - [BUMC XNAT consulting](https://bu.service-now.com/incident.do?sys_id=27fc0c0e8719e190a38aedfc0ebb352c&sysparm_view=mygroupswork&sysparm_record_target=task&sysparm_record_row=3&sysparm_record_rows=9&sysparm_record_list=assignment_group%3Djavascript%3AgetMyGroupsAdvanced%280%29%5E123TEXTQUERY321%3Dxnat%5EORDERBYDESCzztextsearchyy)
+
+- ### KB Article
+  - [Common Troubleshooting (for Users)](https://bu.service-now.com/now/nav/ui/classic/params/target/kb_view.do%3Fsys_kb_id%3Dd95547e49744fd949a3a7be0f053afcf%26sysparm_rank%3D1%26sysparm_tsqueryId%3D9fccf9aa93624e5034e4b0cdfaba1085)
