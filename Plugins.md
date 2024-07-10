@@ -10,3 +10,5 @@ Harvard NRG has created there own Docker container called [boldqc](https://githu
 `sudo mv container-service-3.4.3-fat.jar /data/xnat/home/plugins/`  
 `sudo systemctl restart tomcat`  
 `sudo tail -f /var/log/tomcat/catalina.2024-07-10.log`    
+### MRIQC via Container Service
+This is exactly what we would like and requires for using MRIQC on the XNAT archived data. [MRIQC Container Service](https://wiki.xnat.org/container-service/setup-commands)  
