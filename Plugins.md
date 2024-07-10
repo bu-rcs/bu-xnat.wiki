@@ -3,7 +3,7 @@ Plugins for XNAT versions 1.8+ have transformed from simple .jar installations t
 Harvard NRG has created there own Docker container called [boldqc](https://github.com/harvard-nrg/boldqc) which they have been running from their own compute clusters (SLURM, PBS, & LSF). They use a system of control and submission scripts called [executors](https://github.com/harvard-nrg/executors).  
 
 ## XNAT's Container Service
-[XNAT Container Service Docs](https://wiki.xnat.org/container-service/introduction)  
+[XNAT Container Service Docs](https://wiki.xnat.org/container-service)  
 [Container Service Repo](https://github.com/NrgXnat/container-service)  
 ### Installing on XNAT2
 `wget https://github.com/NrgXnat/container-service/releases/download/3.4.3/container-service-3.4.3-fat.jar`  
