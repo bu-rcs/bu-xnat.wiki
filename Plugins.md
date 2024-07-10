@@ -7,4 +7,4 @@ Harvard NRG has created there own Docker container called [boldqc](https://githu
 `wget https://github.com/NrgXnat/container-service/releases/download/3.4.3/container-service-3.4.3-fat.jar`  
 `sudo mv container-service-3.4.3-fat.jar /data/xnat/home/plugins/`  
 `sudo systemctl restart tomcat`  
-`sudo tail -f /var/log/tomcat/catalina.2024-07-10.log'  
+`sudo tail -f /var/log/tomcat/catalina.2024-07-10.log`    
