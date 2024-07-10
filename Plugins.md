@@ -5,7 +5,7 @@ Harvard NRG has created there own Docker container called [boldqc](https://githu
 ## XNAT's Container Service
 [XNAT Container Service Docs](https://wiki.xnat.org/container-service/introduction)  
 [Container Service Repo](https://github.com/NrgXnat/container-service)  
-### Installing Container Service on XNAT2
+### Installing on XNAT2
 `wget https://github.com/NrgXnat/container-service/releases/download/3.4.3/container-service-3.4.3-fat.jar`  
 `sudo mv container-service-3.4.3-fat.jar /data/xnat/home/plugins/`  
 `sudo systemctl restart tomcat`  
