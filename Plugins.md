@@ -1,7 +1,7 @@
 Plugins for XNAT versions 1.8+ have transformed from simple .jar installations to external [container service](https://wiki.xnat.org/container-service/). They are intended to be run via docker and on external dedicated Docker/Kubernetes swarms. 
 
 ## SCC Job Scheduling
-Mike has enabled job submission from the xnat2.bu.edu host. This is set on a per-user basis. To enable additional users, please following instructions in the following README (on xnat2):
+Mike has enabled job submission from the xnat2.bu.edu host. This is set on a per-user basis. To enable additional users, please following instructions in the following README (on xnat2):  
 `/usr/local/sge/README`
 
 ## Relevant Containers
