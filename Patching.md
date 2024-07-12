@@ -28,3 +28,5 @@ sudo systemctl start nginx
 ```
 sudo tail -f /var/log/tomcat/catalina.2024-03-02.log
 ```
+### Mail service config
+There was a misconfiguration in the mail system on the host xnat2. Mike investigated and fixed this 7/9/2024. This was not caused by the xnat system or initialization. 
