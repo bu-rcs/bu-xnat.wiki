@@ -1,5 +1,6 @@
+### XNAT Version Patch
 To patch the XNAT service, it should only be a matter of downloading the new WAR file and replacing the current one. 
-### Politely Stop Services
+#### Politely Stop Services
   - turn off tomcat, postgresql, and nginx
 ```
 sudo systemctl stop tomcat
@@ -12,13 +13,13 @@ sudo systemctl stop nginx
 cd ~
 wget https://api.bitbucket.org/2.0/repositories/xnatdev/xnat-web/downloads/xnat-web-1.8.9.2.war
 ```
-### Rename war file to ROOT.war so it's available at server root path
+#### Rename war file to ROOT.war so it's available at server root path
 ```
 mv xnat-web-1.8.9.2.war ROOT.war
 sudo mv ROOT.war /var/lib/tomcat/webapps
 sudo chown xnat:xnat /var/lib/tomcat/webapps/ROOT.war 
 ```
-### Restart services and monitor Catalina until it's successful
+#### Restart services and monitor Catalina until it's successful
 ```
 sudo systemctl start tomcat
 sudo systemctl start postgresql
