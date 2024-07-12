@@ -1,5 +1,9 @@
 Plugins for XNAT versions 1.8+ have transformed from simple .jar installations to external [container service](https://wiki.xnat.org/container-service/). They are intended to be run via docker and on external dedicated Docker/Kubernetes swarms. 
 
+## SCC Job Scheduling
+Mike has enabled job submission from the xnat2.bu.edu host. This is set on a per-user basis. To enable additional users, please following instructions in the following README (on xnat2):
+`/usr/local/sge/README`
+
 ## Relevant Containers
 [MRIQC](https://mriqc.readthedocs.io/en/latest/index.html) is a specialized quality-control software for brain MRI. While the more popular FMRIPrep pipeline is capable of running most functionality of MRIQC, it is mainly geared towards the first step of MRI analysis, preprocessing. The developers (Poldrach lab) felt there was enough demand for a dedicated tool for quality-control only, and therefore spun up MRIQC as a new child-project.
 
