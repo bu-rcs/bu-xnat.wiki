@@ -7,7 +7,7 @@ sudo systemctl stop tomcat
 sudo systemctl stop postgresql
 sudo systemctl stop nginx
 ```
-### Download the patched WAR file
+#### Download the patched WAR file
   - Can find latest WAR file here: https://www.xnat.org/download/
 ```
 cd ~
