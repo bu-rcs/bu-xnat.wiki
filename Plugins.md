@@ -28,4 +28,6 @@ Harvard NRG has created there own Docker container called [boldqc](https://githu
 `sudo tail -f /var/log/tomcat/catalina.2024-07-10.log`    
 ### MRIQC via Container Service
 This is exactly what we would like and requires for using MRIQC on the XNAT archived data. [MRIQC Container Service](https://wiki.xnat.org/container-service/setup-commands)  
-
+### Filtering Scans for Container Service
+[youtube demo](https://wiki.xnat.org/container-service/enabling-automated-commands-via-the-event-service)  
+You can pull information from the dicom header to filter the inputs in the field "Event Payload Filter" in the **Create Event Subscription** window. The demo for this starts around 5:30 in the video, but the whole thing is only 9 minutes long. You can see that a combination of xnat tags and tags from the dicom itself are being passed to the container. 
