@@ -1,6 +1,4 @@
-Welcome to the bu-xnat wiki!
-
-
+# Welcome to the bu-xnat wiki!
 This wiki hosts information on the XNAT system in place at the Cognitive Neuroimaging Center (CNC) within Kilachand. 
 
 - [CNC Imaging Workflow](https://github.com/bu-rcs/bu-xnat/wiki/CNC-Imaging-Workflow)  
@@ -13,8 +11,8 @@ This wiki hosts information on the XNAT system in place at the Cognitive Neuroim
 - [LDAPS Authentication](https://github.com/bu-rcs/bu-xnat/wiki/LDAP-Authentication)
 - [ServiceNow 2.0 Tickets](https://github.com/bu-rcs/bu-xnat/wiki/ServiceNow-2.0)  
 - [ServiceNow Archive Tickets](https://github.com/bu-rcs/bu-xnat/wiki/ServiceNow-Archive)  
-
-Responsibilities & Roles:
+  
+## Responsibilities & Roles:
 | XNAT / CNC Role | Name | Email | Group | Notes |   
 |----------|----------|----------|----------|----------|
 | xnat.bu.edu user support | Stephanie McMains | mcmains@bu.edu | CNC |
