@@ -1,4 +1,7 @@
 These are tickets about XNAT in the new ServiceNow that can be helpful for context in the initiation of this workflow:
+- ### xnat2 
+  - [create xnat2 VM](https://bu.service-now.com/incident.do?sys_id=e63a887bc36171d0ab6007f9d0013181&sysparm_record_target=incident&sysparm_record_row=15&sysparm_record_rows=27&sysparm_record_list=caller_id%3Djavascript%3Ags.getUserID%28%29%5EORDERBYDESCsys_updated_on)  
+
 - ### mribkup
   - [update sort and tar](https://bu.service-now.com/incident.do?sys_id=d248bd7e87ceedd018577408dabb3598&sysparm_view=mygroupswork&sysparm_record_target=task&sysparm_record_row=9&sysparm_record_rows=9&sysparm_record_list=assignment_group%3Djavascript%3AgetMyGroupsAdvanced%280%29%5E123TEXTQUERY321%3Dxnat%5EORDERBYDESCzztextsearchyy)
 
