@@ -13,3 +13,13 @@ This wiki hosts information on the XNAT system in place at the Cognitive Neuroim
 - [LDAPS Authentication](https://github.com/bu-rcs/bu-xnat/wiki/LDAP-Authentication)
 - [ServiceNow 2.0 Tickets](https://github.com/bu-rcs/bu-xnat/wiki/ServiceNow-2.0)  
 - [ServiceNow Archive Tickets](https://github.com/bu-rcs/bu-xnat/wiki/ServiceNow-Archive)  
+
+Responsibilities & Roles:
+| XNAT / CNC Role | Name | Email | Group | Notes |   
+|----------|----------|----------|----------|----------|
+| xnat.bu.edu user support | Stephanie McMains | mcmains@bu.edu | CNC |
+| xnat.bu.edu sys-admin | Mike Dugan | dugan@bu.edu | RCS | |
+| xnat-db.bu.edu sys-admin | Mike Dugan | dugan@bu.edu | RCS | |
+| xnat2.bu.edu user support | Stephanie McMains | mcmains@bu.edu | CNC | |
+| xnat2.bu.edu sys-admin | Storage & Systems Administration | sn-sysops-server-admin-l@bu.edu | IS&T | |
+| mribkup on xnat2.bu.edu | Mitch | mhorn@bu.edu | RCS | make sure cronjobs run / troubleshoot backups |
