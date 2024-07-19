@@ -14,10 +14,12 @@ This wiki hosts information on the XNAT system in place at the Cognitive Neuroim
   
 ## Responsibilities & Roles:
 | XNAT / CNC Role | Name | Email | Group | Notes |   
-|----------|----------|----------|----------|----------|
-| xnat.bu.edu user support | Stephanie McMains | mcmains@bu.edu | CNC |
-| xnat.bu.edu sys-admin | Mike Dugan | dugan@bu.edu | RCS | |
-| xnat-db.bu.edu sys-admin | Mike Dugan | dugan@bu.edu | RCS | |
-| xnat2.bu.edu user support | Stephanie McMains | mcmains@bu.edu | CNC | |
-| xnat2.bu.edu sys-admin | Storage & Systems Administration | sn-sysops-server-admin-l@bu.edu | IS&T | |
-| mribkup on xnat2.bu.edu | Mitch | mhorn@bu.edu | RCS | make sure cronjobs run / troubleshoot backups |
+|----------------------------------|----------|----------|----------|----------|
+| `xnat.bu.edu` user support | Mitch / Stephanie McMains | mcmains@bu.edu | CNC |
+| `xnat.bu.edu` sys-admin | Mike Dugan | dugan@bu.edu | RCS | |
+| `xnat-db.bu.edu` sys-admin | Mike Dugan | dugan@bu.edu | RCS | |
+| `xnat2.bu.edu` user support | Mitch / Stephanie McMains | mcmains@bu.edu | CNC | |
+| `xnat2.bu.edu` sys-admin | Storage & Systems Administration | sn-sysops-server-admin-l@bu.edu | IS&T | |
+| mribkup on `xnat2.bu.edu` | Mitch | mhorn@bu.edu | RCS | make sure cronjobs run / troubleshoot backups |
+| `nas1:/ou/cilse-cnc` monitoring | Mitch | mhorn@bu.edu | RCS | make sure enough space - this is where xnat and xnat2 systems live. |
+| `nas-ru1.bu.edu/CNC` monitoring | Mitch | mhorn@bu.edu | RCS | make sure enough space - this is where MRI data is stored from scanner. |
