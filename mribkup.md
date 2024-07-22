@@ -19,5 +19,5 @@ export DCMDICTPATH=/home/mribkup/dcmtk/usr/share/dcmtk/dicom.dic
   - https://github.com/bu-rcs/xnat-mribkup/tree/main/clarkdc
 
 - ### Output 
-output is emailed to group xnat-admin@scv.bu.edu
-output is also saved to the following file /home/mribkup/xnat-mribkup/CILSE-CNC
+  - output is emailed to group xnat-admin@scv.bu.edu
+  - output is also saved to the following file /home/mribkup/xnat-mribkup/CILSE-CNC
