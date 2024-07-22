@@ -4,6 +4,7 @@ These are tickets about XNAT in the new ServiceNow that can be helpful for conte
 
 - ### mribkup
   - [update sort and tar](https://bu.service-now.com/incident.do?sys_id=d248bd7e87ceedd018577408dabb3598&sysparm_view=mygroupswork&sysparm_record_target=task&sysparm_record_row=9&sysparm_record_rows=9&sysparm_record_list=assignment_group%3Djavascript%3AgetMyGroupsAdvanced%280%29%5E123TEXTQUERY321%3Dxnat%5EORDERBYDESCzztextsearchyy)
+  - [sort stopped running](https://bu.service-now.com/incident.do?sys_id=1d0cf729976f8210ff07f027f053af09&sysparm_record_target=incident&sysparm_record_row=1&sysparm_record_rows=301&sysparm_record_list=work_notes_listDYNAMIC90d1921e5f510100a9ad2572f2b477fe%5EORDERBYDESCsys_updated_on)
 
 - ### other
   - [xnat crash due to capacity](https://bu.service-now.com/incident.do?sys_id=d3287d479337e190511bfd0d6cba10f9&sysparm_view=mygroupswork&sysparm_record_target=task&sysparm_record_row=8&sysparm_record_rows=9&sysparm_record_list=assignment_group%3Djavascript%3AgetMyGroupsAdvanced%280%29%5E123TEXTQUERY321%3Dxnat%5EORDERBYDESCzztextsearchyy)
