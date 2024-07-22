@@ -20,4 +20,4 @@ export DCMDICTPATH=/home/mribkup/dcmtk/usr/share/dcmtk/dicom.dic
 
 - ### Output 
   - output is emailed to group xnat-admin@scv.bu.edu
-  - output is also saved to the following file /home/mribkup/xnat-mribkup/CILSE-CNC
+  - output is also saved to the following file `/home/mribkup/xnat-mribkup/CILSE-CNC`
