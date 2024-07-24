@@ -11,6 +11,7 @@ This wiki hosts information on the XNAT system in place at the Cognitive Neuroim
 - [LDAPS Authentication](https://github.com/bu-rcs/bu-xnat/wiki/LDAP-Authentication)
 - [ServiceNow 2.0 Tickets](https://github.com/bu-rcs/bu-xnat/wiki/ServiceNow-2.0)  
 - [ServiceNow Archive Tickets](https://github.com/bu-rcs/bu-xnat/wiki/ServiceNow-Archive)  
+- [Yaxil](https://github.com/bu-rcs/bu-xnat/wiki/Yaxil)  
   
 ## Responsibilities & Roles:
 | XNAT / CNC Role | Name | Email | Group | Notes |   
