@@ -1,4 +1,8 @@
 These are tickets about XNAT in the new ServiceNow that can be helpful for context in the initiation of this workflow:
+
+- ### xnat2 compute VM
+  - [VM Request: a docker server](https://bu.service-now.com/nav_to.do?uri=%2Fincident.do%3Fsys_id%3D6324dbb5971b4e100a233f7c1253afdd%26sysparm_stack%3D%26sysparm_view%3D)
+
 - ### xnat2 
   - [create xnat2 VM](https://bu.service-now.com/incident.do?sys_id=e63a887bc36171d0ab6007f9d0013181&sysparm_record_target=incident&sysparm_record_row=15&sysparm_record_rows=27&sysparm_record_list=caller_id%3Djavascript%3Ags.getUserID%28%29%5EORDERBYDESCsys_updated_on)  
 
