@@ -32,8 +32,8 @@ createdb --owner=xnat xnat;
 ```
 psql
 \password xnat
-(mitch's personal project name)
-(mitch's personal project name)
+ozymandias
+ozymandias
 \q
 logout
 ```
