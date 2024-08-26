@@ -22,10 +22,22 @@ Harvard NRG has created there own Docker container called [boldqc](https://githu
 [XNAT Container Service Docs](https://wiki.xnat.org/container-service)  
 [Container Service Repo](https://github.com/NrgXnat/container-service)  
 ### Installing on XNAT2
-`wget https://github.com/NrgXnat/container-service/releases/download/3.4.3/container-service-3.4.3-fat.jar`  
-`sudo mv container-service-3.4.3-fat.jar /data/xnat/home/plugins/`  
-`sudo systemctl restart tomcat`  
-`sudo tail -f /var/log/tomcat/catalina.2024-07-10.log`    
+(new version 3.5.0, installed 8/26/2024)
+```
+# make yourself the xnat user so file ownership is correct
+sudo su xnat
+cd /data/xnat/home/plugins/
+# Move the existing jar away from here
+mv container-service-*.jar ~
+# download
+wget https://api.bitbucket.org/2.0/repositories/xnatdev/container-service/downloads/container-service-3.5.0-fat.jar
+# exit the xnat user
+exit
+# Now run sudo to restart tomcat.  
+sudo systemctl restart tomcat
+# follow the latest log to see if it looks like everything worked ok
+sudo tail -f /var/log/tomcat/catalina.{LATEST}.log
+```
 ### MRIQC via Container Service
 This is exactly what we would like and requires for using MRIQC on the XNAT archived data. [MRIQC Container Service](https://wiki.xnat.org/container-service/setup-commands)  
 ### Filtering Scans for Container Service
