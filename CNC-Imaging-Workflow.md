@@ -20,9 +20,9 @@ There's a number of machines that are used and involved in to workflow. This is 
 ### Workflow
 1. Scan is acquired on the MRI machine and images (DICOMS) are stored locally on the scanner.
 2. Images are pushed to Windows NAS (nas-ru1.bu.edu:/DATA/tmp) from the scanner. 
-3. Images are separately pushed to BU XNAT-1 (xnat.bu.edu).
+3. Images are separately pushed to BU XNAT-1 (xnat.bu.edu). Pushed automatically to xnat2 by the scanner, the scanning software is configured to do this. push to xnat1 was automatic, that can now be triggered automatically.
 4. Each night, a cronjob on xnat2.bu.edu is run under service user mribkup. This cronjob does 2 things to the images in nas-ru1.bu.edu:/DATA/tmp
   a. Sort the new DICOMS into nas-ru1.bu.edu:/DATA/INVESTIGATORS by the lab PI. Once sorted, removed from /DATA/tmp. 
   b. Archives (tar and zip) studies within nas-ru1.bu.edu:/DATA/INVESTIGATORS that are older than 2-weeks old. 
 5. Cronjob runs daily on xnat2.bu.edu under service user mribkup. This cronjob checks the storage utility on nas-ru1.bu.edu and nas1:/ou/cilse-cnc. 
-6. Once pushed to BU XNAT-1 (xnat.bu.edu), images are automatically sorted/tagged by the system. This data is stored on nas1:/ou/cilse-cnc. 
+6. Once pushed to BU XNAT-2 (xnat2.bu.edu), images are stored in the "prearchive" folder (`/data/xnat/prearchive`) and automatically sorted/tagged by the xnat software. This data is stored on nas1:/ou/cilse-cnc.  
