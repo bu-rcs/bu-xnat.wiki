@@ -42,11 +42,8 @@ logout
 sudo systemctl restart postgresql.service
 ```
 # Configure Tomcat
-- create the xnat user and group
-```
-sudo groupadd xnat
-sudo useradd -m -g xnat -s /bin/bash xnat
-```
+- The xnat user & group are defined in AD, do not add a local user with that name!
+ 
 - set tomcat.conf user and groups for xnat
 ```
 cd /etc/tomcat/
