@@ -10,13 +10,22 @@ The "xnat" user needs to be added to the "docker" group on xnat2.bu.edu. The xna
 * Port 4789 UDP (configurable) for overlay network traffic
 
 ## xnat2
+Configure Docker to listen on a Unix socket and to TCP:
+```
+# edit /etc/systemd/system/multi-user.target.wants/docker.service
+# Edit this line:
+ExecStart=/usr/bin/dockerd -H unix:///var/run/docker.sock --containerd=/run/containerd/containerd.sock
+
+
 We'll set up xnat2 as the Docker Swarm master, with xnat2-compute as the lone Swarm worker.  Following the Docker instructions:
 
 ```
 # Run as the xnat user. The IP address is the address of xnat2 ("nslookup xnat2")
 docker swarm init --advertise-addr 10.231.33.70
-# This prints the instructions on joining a worker:
-# docker swarm join --token SWMTKN-1-3koj741zxgalfuu5kai8npoy2aat3z4dehzn9d0hoo750gniq9-3ef65vqyrg0izqt72wwkbutu4 10.231.33.70:2377
+# This prints the instructions on joining a worker. The token is obscured.
+# docker swarm join --token XYZ 10.231.33.70:2377
+# To see the token:
+docker swarm join-token manager
 # Done with xnat2
 ```
 ## xnat2-compute
