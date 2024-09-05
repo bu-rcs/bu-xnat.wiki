@@ -10,6 +10,7 @@ sudo usermod –a –G docker xnat
 ### Docker Swarm connection
 Now we should be able to connect to Docker Swarm over on xnat2:
 ```
-docker swarm join --token SWMTKN-1-3koj741zxgalfuu5kai8npoy2aat3z4dehzn9d0hoo750gniq9-3ef65vqyrg0izqt72wwkbutu4 10.231.33.70:2377
+# Get the token:  docker swarm join-token manager
+docker swarm join --token XYZ 10.231.33.70:2377
 ```
  
