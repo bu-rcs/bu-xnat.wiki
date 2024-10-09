@@ -12,7 +12,7 @@
   - dump the xnat database daily to /data/pg_dump 
 `0 22 * * * /data/pgsql_backup.sh`
   - This was modified on 9/19/2024 by Brian to use the "-F c" option for pg_dump, which uses a binary Postgres format that enables faster restores if needed. The backup file is then compressed with `gzip -9`. 
-  - Backups older than 60 days are automatically deleted in that same script.
+  - Backups older than 90 days are automatically deleted in that same script.
 - System-wide 
 ```
 [mhorn@xnat ~]$ ls /etc/cron.d
