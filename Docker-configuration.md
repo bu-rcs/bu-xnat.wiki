@@ -15,10 +15,8 @@ Configure Docker to listen on a Unix socket and to TCP:
 # edit /etc/systemd/system/multi-user.target.wants/docker.service
 # Edit this line:
 ExecStart=/usr/bin/dockerd -H unix:///var/run/docker.sock --containerd=/run/containerd/containerd.sock
-
-
+```
 We'll set up xnat2 as the Docker Swarm master, with xnat2-compute as the lone Swarm worker.  Following the Docker instructions:
-
 ```
 # Run as the xnat user. The IP address is the address of xnat2 ("nslookup xnat2")
 docker swarm init --advertise-addr 10.231.33.70
