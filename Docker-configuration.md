@@ -30,7 +30,7 @@ docker swarm join-token manager
 After creating the xnat user and adding it to the docker group, join the swarm:
 ```
 # run as the xnat user
-docker swarm join --token SWMTKN-1-3koj741zxgalfuu5kai8npoy2aat3z4dehzn9d0hoo750gniq9-3ef65vqyrg0izqt72wwkbutu4 10.231.33.70:2377
+docker swarm join --token XYZ 10.231.33.70:2377
 ```
 
 # XNAT Service Setup
