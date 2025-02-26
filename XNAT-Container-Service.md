@@ -6,6 +6,8 @@ The container service requires you to set up what XNAT calls command definitions
 
 ## XNAT Command Definition Expanded
 
+Below is a completely blank command definition file. This contains all of the possible options when running a docker container with the container service.
+
 ```
 {
     "name": "",
@@ -124,3 +126,6 @@ The container service requires you to set up what XNAT calls command definitions
     ]
 }
 ```
+
+Each option within this command definition file is expanded upon in the table below:
+
