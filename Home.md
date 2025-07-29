@@ -27,10 +27,10 @@ This wiki hosts information on the XNAT system in place at the Cognitive Neuroim
 ## Responsibilities & Roles:
 | XNAT / CNC Role | Name | Group | Notes |   
 |----------------------------------|----------|----------|----------|
-| `xnat.bu.edu` user support | Kyle Kurkela / Stephanie McMains | CNC |
+| `xnat.bu.edu` user support | Kyle Kurkela / Stephanie McMains | CNC | onboards new users, troubleshooting. |
 | `xnat.bu.edu` sys-admin | Mike Dugan | RCS | |
 | `xnat-db.bu.edu` sys-admin | Mike Dugan | RCS | |
-| `xnat2.bu.edu` user support | Kyle Kurkela / Stephanie McMains CNC | |
+| `xnat2.bu.edu` user support | Kyle Kurkela / Stephanie McMains CNC | onboards new users, troubleshooting. |
 | `xnat2.bu.edu` sys-admin | Storage & Systems Administration IS&T | |
 | mribkup on `xnat2.bu.edu` | Kyle Kurkela | RCS | make sure cronjobs run / troubleshoot backups |
 | `nas1:/ou/cilse-cnc` monitoring | Storage Administration | IS&T | cronjob on xnat2.bu.edu that send semi-monthly storage checks to xnat-admin |
