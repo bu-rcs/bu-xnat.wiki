@@ -1,5 +1,7 @@
 For reference, XNAT-2 refers to xnat2.bu.edu.
 
+Also refer to the official [XNAT website's installation guide](https://wiki.xnat.org/documentation/xnat-installation-guide).
+
 # Pre-req Software
 - ### Java
   - java 1.8.0_402
