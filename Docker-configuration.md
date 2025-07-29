@@ -1,7 +1,7 @@
 # VM Setup of Docker and Docker Swarm
 
 ## Docker
-xnat2.bu.edu and xnat2-compute.bu.edu VMs have Docker installed by the Server Administration group. Version 27 as of Sept, 2024. This is compatible with the XNAT Container Service v3.5.0 or greater.
+`xnat2.bu.edu` and `xnat2-compute.bu.edu` VMs have Docker installed by the Server Administration group. Version 27 as of Sept, 2024. This is compatible with the XNAT Container Service v3.5.0 or greater.
 
 ### Setup notes:
 The `xnat` user needs to be added to the `docker` group on xnat2.bu.edu. The xnat user should be created on xnat2-compute with the same group/user id's as on xnat2. Per the [Docker docs](https://docs.docker.com/engine/swarm/swarm-tutorial/#open-protocols-and-ports-between-the-hosts) the following ports have been opened between these two VMs by Robert Pitkin:
