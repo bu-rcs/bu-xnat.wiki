@@ -15,7 +15,7 @@ This wiki hosts information on the XNAT system in place at the Cognitive Neuroim
   
 ## Responsibilities & Roles:
 | XNAT / CNC Role | Name | Group | Notes |   
-|----------------------------------|----------|----------|----------|----------|
+|----------------------------------|----------|----------|----------|
 | `xnat.bu.edu` user support | Kyle Kurkela / Stephanie McMains | CNC |
 | `xnat.bu.edu` sys-admin | Mike Dugan | RCS | |
 | `xnat-db.bu.edu` sys-admin | Mike Dugan | RCS | |
