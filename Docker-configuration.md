@@ -4,7 +4,7 @@
 xnat2.bu.edu and xnat2-compute.bu.edu VMs have Docker installed by the Server Administration group. Version 27 as of Sept, 2024. This is compatible with the XNAT Container Service v3.5.0 or greater.
 
 ### Setup notes:
-The "xnat" user needs to be added to the "docker" group on xnat2.bu.edu. The xnat user should be created on xnat2-compute with the same group/user id's as on xnat2. Per the [Docker docs](https://docs.docker.com/engine/swarm/swarm-tutorial/#open-protocols-and-ports-between-the-hosts) the following ports have been opened between these two VMs by Robert Pitkin:
+The `xnat` user needs to be added to the `docker` group on xnat2.bu.edu. The xnat user should be created on xnat2-compute with the same group/user id's as on xnat2. Per the [Docker docs](https://docs.docker.com/engine/swarm/swarm-tutorial/#open-protocols-and-ports-between-the-hosts) the following ports have been opened between these two VMs by Robert Pitkin:
 * Port 2377 TCP for communication with and between manager nodes
 * Port 7946 TCP/UDP for overlay network node discovery
 * Port 4789 UDP (configurable) for overlay network traffic
