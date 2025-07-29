@@ -14,16 +14,16 @@ This wiki hosts information on the XNAT system in place at the Cognitive Neuroim
 - [Yaxil](https://github.com/bu-rcs/bu-xnat/wiki/Yaxil)  
   
 ## Responsibilities & Roles:
-| XNAT / CNC Role | Name | Email | Group | Notes |   
+| XNAT / CNC Role | Name | Group | Notes |   
 |----------------------------------|----------|----------|----------|----------|
-| `xnat.bu.edu` user support | Kyle Kurkela / Stephanie McMains | mcmains@bu.edu | CNC |
-| `xnat.bu.edu` sys-admin | Mike Dugan | dugan@bu.edu | RCS | |
-| `xnat-db.bu.edu` sys-admin | Mike Dugan | dugan@bu.edu | RCS | |
-| `xnat2.bu.edu` user support | Kyle Kurkela / Stephanie McMains | mcmains@bu.edu | CNC | |
-| `xnat2.bu.edu` sys-admin | Storage & Systems Administration | sn-sysops-server-admin-l@bu.edu | IS&T | |
-| mribkup on `xnat2.bu.edu` | Kyle Kurkela | xnat-admin@scv.bu.edu | RCS | make sure cronjobs run / troubleshoot backups |
-| `nas1:/ou/cilse-cnc` monitoring | Storage Administration | ist-storage-administration@bu.edu | IS&T | cronjob on xnat2.bu.edu that send semi-monthly storage checks to xnat-admin |
-| `nas-ru1.bu.edu/CNC` monitoring | Storage Administration| ist-storage-administration@bu.edu | IS&T | cronjob on xnat2.bu.edu that send semi-monthly storage checks to xnat-admin |
+| `xnat.bu.edu` user support | Kyle Kurkela / Stephanie McMains | CNC |
+| `xnat.bu.edu` sys-admin | Mike Dugan | RCS | |
+| `xnat-db.bu.edu` sys-admin | Mike Dugan | RCS | |
+| `xnat2.bu.edu` user support | Kyle Kurkela / Stephanie McMains CNC | |
+| `xnat2.bu.edu` sys-admin | Storage & Systems Administration IS&T | |
+| mribkup on `xnat2.bu.edu` | Kyle Kurkela | RCS | make sure cronjobs run / troubleshoot backups |
+| `nas1:/ou/cilse-cnc` monitoring | Storage Administration | IS&T | cronjob on xnat2.bu.edu that send semi-monthly storage checks to xnat-admin |
+| `nas-ru1.bu.edu/CNC` monitoring | Storage Administration| IS&T | cronjob on xnat2.bu.edu that send semi-monthly storage checks to xnat-admin |
 
 ## Group Email
 `xnat-admin@scv.bu.edu` is used for webserver communication from XNAT2. Email is managed by dugan@bu.edu and received by:
