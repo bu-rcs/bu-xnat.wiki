@@ -1,4 +1,4 @@
-Enabling LDAPS in XNAT requires an XNAT plugin.
+Enabling LDAPS in XNAT requires an [XNAT plugin](https://wiki.xnat.org/xnat-tools/xnat-ldap-authentication-plugin).
 
 - get the jar file (plugin)
 ```
