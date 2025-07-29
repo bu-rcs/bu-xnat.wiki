@@ -37,9 +37,4 @@ This wiki hosts information on the XNAT system in place at the Cognitive Neuroim
 | `nas-ru1.bu.edu/CNC` monitoring | Storage Administration| IS&T | cronjob on xnat2.bu.edu that send semi-monthly storage checks to xnat-admin |
 
 ## Group Email
-`xnat-admin@scv.bu.edu` is used for webserver communication from XNAT2. Email is managed by dugan@bu.edu and received by:
-* kkurkela@bu.edu
-* mcmains@bu.edu
-* dugan@bu.edu
-* ktrn@bu.edu  
-
+`xnat-admin@scv.bu.edu` is used for webserver communication from XNAT2. Email is managed by dugan@bu.edu. A list of BU staff that receives these emails can be found on xnat2.bu.edu: `/home/xnat/xnat-admin_userlist`
