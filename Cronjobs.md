@@ -38,7 +38,7 @@ Below are short descriptions of cronjobs running for the `xnat` user.
   - Backups older than 90 days are automatically deleted in that same script.
 ### System-wide 
 
-Below are a list of the system wide cronjobs on `xnat2.bu.edu`.
+Below is a list of the system wide cronjobs on `xnat2.bu.edu`.
 
 ```
 [user@xnat2 ~]$ sudo ls /etc/cron.d
@@ -49,7 +49,13 @@ Below are a list of the system wide cronjobs on `xnat2.bu.edu`.
 0anacron
 ```
 ## xnat.bu.edu
-- System-wide 
+
+Below are short descriptions cronjobs running on `xnat.bu.edu`.  
+
+### System-wide 
+
+Below is a list of the system-wide cronjobs currently running on `xnat.bu.edu`.  
+
 ```
 [mhorn@xnat ~]$ ls /etc/cron.d
 0hourly  raid-check  savestats  sysstat
@@ -63,20 +69,29 @@ certwatch  logrotate  man-db.cron  mlocate
 0anacron
 ```
 ## xnat-db.bu.edu
-- postgres
+
+Below are short descriptions cronjobs running on `xnat-db.bu.edu`.  
+
+### postgres
+
+Below is a list of the cronjobs running for the user `postgres` on `xnat-db.bu.edu`.
+
 ```
 0 22 * * * /var/lib/pgsql/scripts/pgsql_backup.sh
 ```
-- System-wide 
+### System-wide 
+
+Below is a list of the cronjobs running system-wide on `xnat-db.bu.edu`.  
+
 ```
-[xnat@xnat ~]$ ls /etc/cron.d
+[user@xnat-db ~]$ sudo ls /etc/cron.d
 0hourly  raid-check  savestats  sysstat
 ```
 ```
-[xnat@xnat ~]$ ls /etc/cron.daily/
+[user@xnat-db ~]$ sudo ls /etc/cron.daily/
 certwatch  logrotate  man-db.cron  mlocate
 ```
 ```
-[mhorn@xnat ~]$ ls /etc/cron.hourly/
+[user@xnat-db ~]$ sudo ls /etc/cron.hourly/
 0anacron
 ```
