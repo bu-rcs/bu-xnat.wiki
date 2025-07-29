@@ -12,7 +12,18 @@ This wiki hosts information on the XNAT system in place at the Cognitive Neuroim
 - [ServiceNow 2.0 Tickets](https://github.com/bu-rcs/bu-xnat/wiki/ServiceNow-2.0)  
 - [ServiceNow Archive Tickets](https://github.com/bu-rcs/bu-xnat/wiki/ServiceNow-Archive)  
 - [Yaxil](https://github.com/bu-rcs/bu-xnat/wiki/Yaxil)  
-  
+
+## Machines
+
+| Machine | Notes |
+| -- | -- |
+| xnat.bu.edu | server that hosts the first installation of xnat. Currently running XNAT version 1.7.6 Build 1694. Only ssh-accessible from the SCC. |
+| xnat-db.bu.edu | |
+| xnat2.bu.edu | server that hosts the second installation of xnat. Currently running XNAT version 1.8.10.1 Build 52. |
+| xnat2-compute.bu.edu | virtual machine. Only ssh accessible from xnat2.bu.edu. Designed to handle computations (i.e., QA routines) for xnat2. |
+| nas1:/ou/cilse-cnc | [Network file storage](https://www.bu.edu/tech/services/infrastructure/storage-backup/network-file-storage/) specifically for XNAT and XNAT2 data. The [XNAT File System](https://wiki.xnat.org/documentation/understanding-the-components-of-xnat#UnderstandingtheComponentsofXNAT-XNATFileSystemStructure) lives here. |
+| nas-ru1.bu.edu/CNC | [Network file storage](https://www.bu.edu/tech/services/infrastructure/storage-backup/network-file-storage/) for the Cognitive Neuroimaging Center. Scans from Center are backed up here. |
+
 ## Responsibilities & Roles:
 | XNAT / CNC Role | Name | Group | Notes |   
 |----------------------------------|----------|----------|----------|
