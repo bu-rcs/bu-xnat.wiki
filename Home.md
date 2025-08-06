@@ -20,7 +20,7 @@ This wiki hosts information on the XNAT system in place at the Cognitive Neuroim
 | `xnat.bu.edu` sys-admin | Mike Dugan | RCS | |
 | `xnat-db.bu.edu` sys-admin | Mike Dugan | RCS | |
 | `xnat2.bu.edu` user support | Kyle Kurkela / Stephanie McMains | CNC | onboards new users, troubleshooting. |
-| `xnat2.bu.edu` sys-admin | Storage & Systems Administration IS&T | |
+| `xnat2.bu.edu` sys-admin | Storage & Systems Administration IS&T | IS&T |
 | mribkup on `xnat2.bu.edu` | Kyle Kurkela | RCS | make sure cronjobs run / troubleshoot backups |
 | `nas1:/ou/cilse-cnc` monitoring | Storage Administration | IS&T | cronjob on xnat2.bu.edu that send semi-monthly storage checks to xnat-admin |
 | `nas-ru1.bu.edu/CNC` monitoring | Storage Administration| IS&T | cronjob on xnat2.bu.edu that send semi-monthly storage checks to xnat-admin |
