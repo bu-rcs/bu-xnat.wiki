@@ -10,7 +10,7 @@ The main problem I see here is that we have customized the XNAT installation suc
 
 ### Solutions:
 
-#### Step 1 Check that the tomcat service 
+#### Step 1 Check the tomcat service 
 
 Is the service running?
 
