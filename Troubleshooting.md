@@ -1,8 +1,6 @@
 # This page contains troubleshooting instructions for common XNAT2 errors:
 
-## Problem: 
-
-users cannot access the XNAT2 web interface (while on the BU network, they visit xnat2.bu.edu). The webpage will take a long time to load, stuck in a perpetual loading state in your web browser, eventually giving the user a webpage that looks like this:
+## Problem: users cannot access the XNAT2 web interface (while on the BU network, they visit xnat2.bu.edu). The webpage will take a long time to load, stuck in a perpetual loading state in your web browser, eventually giving the user an error webpage.
 
 ![xnat2 nginx error screen](url)
 
@@ -12,9 +10,9 @@ The main problem I see here is that we have customized the XNAT installation suc
 
 ## Solutions:
 
-### Step 1
+### Step 1 Check that the tomcat service 
 
-Check that the tomcat service is running using this command to check it status:
+Is the service running?
 
 ```
 sudo systemctl status tomcat
@@ -22,14 +20,13 @@ sudo systemctl status tomcat
 
 ![tomcat service status](url)
 
-Check the tomcat logs using this command:
+Are there any errors?
 
 ```
 sudo journalctl -u tomcat.service -f
 ```
 
 ![tomcat service logs](url)
-
 
 What you can see in this example is that although the tomcat service is running, there is clearly some critical errors that must be addressed. The logs indicate a permissions issue: tomcat cannot access this file `/usr/share/tomcat/conf/tomcat-users.xml`.
 
@@ -38,7 +35,7 @@ ls -l /usr/share/tomcat/conf/tomcat-users.xml
 -rw-r----- 1 root tomcat 3231 Aug 17 16:09 /usr/share/tomcat/conf/tomcat-users.xml
 ```
 
-### Step 2
+### Step 2: Stop the tomcat service.
 
 Stop the tomcat service:
 
@@ -46,9 +43,9 @@ Stop the tomcat service:
 sudo service tomcat stop
 ```
 
-### Step 3
+### Step 3 Make sure key directories are owned by the xnat:xnat user:group.
 
-Make sure these directories are owned by the xnat:xnat user:group:
+Some update/other user changes ownership of some key directories back to the tomcat user:
 
 ```
 sudo ls -ld /var/lib/tomcat /etc/tomcat /var/log/tomcat/ /var/cache/tomcat
@@ -74,16 +71,13 @@ drwxr-xr-x 3 xnat xnat    21 Aug 17 16:09 /var/lib/tomcat
 drwxrwx--- 2 xnat xnat 16384 Aug 17 16:09 /var/log/tomcat/
 ```
 
-### Step 4
-
-
-Restart the tomcat service
+### Step 4 Restart the tomcat service
 
 ```
 sudo service tomcat start
 ```
 
-Check that tomcat service:
+Check the status of the tomcat service:
 
 ```
 sudo systemctl status tomcat
