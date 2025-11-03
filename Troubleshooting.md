@@ -2,7 +2,7 @@ This page contains troubleshooting instructions for common XNAT2 errors:
 
 ## Problem: users cannot access the XNAT2 web interface (while on the BU network, they visit xnat2.bu.edu). The webpage will take a long time to load, stuck in a perpetual loading state in your web browser, eventually giving the user an error webpage.
 
-![xnat2 nginx error screen](url)
+![xnat2 nginx error screen](https://github.com/bu-rcs/bu-xnat/blob/main/xnat2_down.png)
 
 I (Kyle Kurkela, author) do not entirely know the root cause of this error. This appears to happen fairly regularly. @Mike Dugan probably has a better idea of what is happening. What I think is going on is the other IS&T group that administers the xnat2.bu.edu Virtual Machine updates tomcat and breaks our custom setup for this machine.
 
@@ -18,7 +18,7 @@ Is the service running?
 sudo systemctl status tomcat
 ```
 
-![tomcat service status](url)
+![tomcat service status](https://github.com/bu-rcs/bu-xnat/blob/main/tomcat_status.png)
 
 Are there any errors?
 
@@ -26,7 +26,7 @@ Are there any errors?
 sudo journalctl -u tomcat.service -f
 ```
 
-![tomcat service logs](url)
+![tomcat service logs](https://github.com/bu-rcs/bu-xnat/blob/main/tomcat_logs.png)
 
 What you can see in this example is that although the tomcat service is running, there is clearly some critical errors that must be addressed. The logs indicate a permissions issue: tomcat cannot access this file `/usr/share/tomcat/conf/tomcat-users.xml`.
 
