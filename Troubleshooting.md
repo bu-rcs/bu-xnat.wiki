@@ -8,9 +8,9 @@ I (Kyle Kurkela, author) do not entirely know the root cause of this error. This
 
 The main problem I see here is that we have customized the XNAT installation such that instead of running the XNAT application under the user "tomcat", we run it under the user/group xnat:xnat -- see the XNAT2 installation wiki page. The installation process involves changing the owner of all files and directories in /usr/share/tomcat FROM tomcat --> xnat:xnat.
 
-## Solutions:
+### Solutions:
 
-### Step 1 Check that the tomcat service 
+#### Step 1 Check that the tomcat service 
 
 Is the service running?
 
@@ -35,7 +35,7 @@ ls -l /usr/share/tomcat/conf/tomcat-users.xml
 -rw-r----- 1 root tomcat 3231 Aug 17 16:09 /usr/share/tomcat/conf/tomcat-users.xml
 ```
 
-### Step 2: Stop the tomcat service.
+#### Step 2: Stop the tomcat service.
 
 Stop the tomcat service:
 
@@ -43,7 +43,7 @@ Stop the tomcat service:
 sudo service tomcat stop
 ```
 
-### Step 3 Make sure key directories are owned by the xnat:xnat user:group.
+#### Step 3 Make sure key directories are owned by the xnat:xnat user:group.
 
 Some update/other user changes ownership of some key directories back to the tomcat user:
 
@@ -71,7 +71,7 @@ drwxr-xr-x 3 xnat xnat    21 Aug 17 16:09 /var/lib/tomcat
 drwxrwx--- 2 xnat xnat 16384 Aug 17 16:09 /var/log/tomcat/
 ```
 
-### Step 4 Restart the tomcat service
+#### Step 4 Restart the tomcat service
 
 ```
 sudo service tomcat start
