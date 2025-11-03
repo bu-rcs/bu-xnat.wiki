@@ -1,4 +1,4 @@
-# This page contains troubleshooting instructions for common XNAT2 errors:
+This page contains troubleshooting instructions for common XNAT2 errors:
 
 ## Problem: users cannot access the XNAT2 web interface (while on the BU network, they visit xnat2.bu.edu). The webpage will take a long time to load, stuck in a perpetual loading state in your web browser, eventually giving the user an error webpage.
 
