@@ -1,8 +1,12 @@
 This page contains troubleshooting instructions for common XNAT2 errors:
 
-## Problem: users cannot access the XNAT2 web interface (while on the BU network, they visit xnat2.bu.edu). The webpage will take a long time to load, stuck in a perpetual loading state in your web browser, eventually giving the user an error webpage.
+## Problem: users cannot access the XNAT2 web interface (while on the BU network, they visit xnat2.bu.edu). The webpage will take a long time to load, stuck in a perpetual loading state in your web browser, eventually giving the user an error webpage like this:
 
 ![xnat2 nginx error screen](https://github.com/bu-rcs/bu-xnat/blob/main/xnat2_down.png)
+
+or like this:
+
+![xnat2 HTTP Status 404 -- Not Found](https://github.com/bu-rcs/bu-xnat/blob/main/xnat2_httpstatus404.png)
 
 I (Kyle Kurkela, author) do not entirely know the root cause of this error. This appears to happen fairly regularly. @Mike Dugan probably has a better idea of what is happening. What I think is going on is the other IS&T group that administers the xnat2.bu.edu Virtual Machine updates tomcat and breaks our custom setup for this machine.
 
